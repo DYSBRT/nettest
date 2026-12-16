@@ -57,13 +57,14 @@
 
 > **提示**：在 GitHub 网页端编辑本 `README.md` 时，直接把手机截图拖进下方表格对应单元格，GitHub 会自动上传并生成图片链接。
 
-| 首页信号与 CA 矩阵 | 基站配置与设备/承建方识别 | 灵动岛与顶部快捷测速 |
+| 首页信号与 CA 矩阵 | 基站配置与设备/承建方识别 | 灵动岛 |
 | :---: | :---: | :---: |
-| <img width="864" height="1920" alt="b76e7ef29331da1c3c40eb404b33a0f7" src="https://github.com/user-attachments/assets/04b0d69d-0062-41a6-bdc9-475b976da5f2" /> | <img width="864" height="1920" alt="b76e7ef29331da1c3c40eb404b33a0f7" src="https://github.com/user-attachments/assets/9971cd3e-612e-43e9-8aa6-8b519b9a7760" /> | *(在此拖入灵动岛截图)* |
+| <img width="1440" height="3200" alt="Screenshot_2026-12-16-10-11-13-094_com dysbrt nettest" src="https://github.com/user-attachments/assets/b90ef297-a10d-4fab-94a2-fa0691dab856" />
+ | <img width="864" height="1920" alt="b76e7ef29331da1c3c40eb404b33a0f7" src="https://github.com/user-attachments/assets/9971cd3e-612e-43e9-8aa6-8b519b9a7760" /> | <img width="1440" height="255" alt="Screenshot_2026-12-16-10-13-36-930_com miui home-edit" src="https://github.com/user-attachments/assets/789a887d-6791-4951-8dc6-384d45dc5bca" /> |
 
-| 锁频与模板管理 | 甘城猫猫外观与主题设置 | SA 会话与信令页面 |
+| 锁频与模板管理 | 基带信息查看与编辑 | SA 会话页面 |
 | :---: | :---: | :---: |
-| *(在此拖入锁频页截图)* | *(在此拖入设置页截图)* | *(在此拖入 SA Sessions / 信令截图)* |
+| <img width="1440" height="3200" alt="Screenshot_2026-12-16-10-14-41-449_com dysbrt nettest" src="https://github.com/user-attachments/assets/665709ff-0d50-4c7a-81b7-fef079c59f44" /> | <img width="1440" height="3200" alt="Screenshot_2026-12-16-10-16-47-601_com dysbrt nettest" src="https://github.com/user-attachments/assets/5f54dfa9-ddaf-42e0-80ab-aabc1b04694f" /> | <img width="1440" height="3200" alt="Screenshot_2026-12-15-05-34-14-292_com dysbrt nettest" src="https://github.com/user-attachments/assets/bcef2fa0-ab4f-4dc3-b529-f576af562a28" /> |
 
 ---
 
