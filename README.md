@@ -72,7 +72,6 @@
 1. 前往 [**Releases 页面**](https://github.com/DYSBRT/nettest/releases) 下载最新版本的 `nettest_vX.X_Release.apk`。
 2. 支持 Android 9.0 及以上系统（推荐 **Root** 设备以获取完整基带底层 DIAG/QMI 数据与锁频能力；无 Root 设备可通过 **Shizuku** 获取部分增强信息）。
 3. 首次启动按引导授予 **位置、电话状态、通知权限（用于灵动岛）与 Root 权限** 即可使用。
-4. 推荐使用 [Obtainium](https://github.com/ImranR98/Obtainium) 订阅本仓库地址 `https://github.com/DYSBRT/nettest` 实现自动检测更新。
 
 ---
 
