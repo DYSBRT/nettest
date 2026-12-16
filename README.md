@@ -12,6 +12,13 @@
   <img src="https://img.shields.io/badge/Android-9.0%2B%20(API%2028%2B)-3DDC84?logo=android&logoColor=white" alt="Android 9+"/>
   <img src="https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20armeabi--v7a-0284C7" alt="ABI"/>
   <img src="https://img.shields.io/badge/License-Free%20%26%20Non--Commercial-059669" alt="Free & Non-Commercial"/>
+  <a href="tencent://message/?uin=3148784692&Site=&Menu=yes">
+    <img src="https://img.shields.io/badge/QQ-3148784692-12B7F5?logo=tencentqq&logoColor=white" alt="QQ 3148784692"/>
+  </a>
+</p>
+
+<p align="center">
+  💬 交流反馈 / 问题联系 QQ：<b>3148784692</b>
 </p>
 
 ---
