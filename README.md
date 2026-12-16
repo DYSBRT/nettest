@@ -1,4 +1,3 @@
-<img width="864" height="1920" alt="b76e7ef29331da1c3c40eb404b33a0f7" src="https://github.com/user-attachments/assets/9e08a413-88e1-487b-9889-79928d25300f" />
 # 网络测试 (NetTest)
 
 <p align="center">
