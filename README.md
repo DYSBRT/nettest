@@ -1,3 +1,4 @@
+<img width="864" height="1920" alt="b76e7ef29331da1c3c40eb404b33a0f7" src="https://github.com/user-attachments/assets/9e08a413-88e1-487b-9889-79928d25300f" />
 # 网络测试 (NetTest)
 
 <p align="center">
@@ -59,7 +60,8 @@
 
 | 首页信号与 CA 矩阵 | 基站配置与设备/承建方识别 | 灵动岛与顶部快捷测速 |
 | :---: | :---: | :---: |
-| *(在此拖入首页截图)* | *(在此拖入 Cell Configurations 截图)* | *(在此拖入灵动岛截图)* |
+| *(在此拖入首页截图)* | *(在此<img width="864" height="1920" alt="b76e7ef29331da1c3c40eb404b33a0f7" src="https://github.com/user-attachments/assets/9971cd3e-612e-43e9-8aa6-8b519b9a7760" />
+拖入 Cell Configurations 截图)* | *(在此拖入灵动岛截图)* |
 
 | 锁频与模板管理 | 甘城猫猫外观与主题设置 | SA 会话与信令页面 |
 | :---: | :---: | :---: |
