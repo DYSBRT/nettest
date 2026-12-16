@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="shot_take">截屏</string>
+    <string name="shot_open">查看截屏</string>
+    <string name="shot_close">关闭截屏</string>
+    <string name="shot_share">分享</string>
+    <string name="shot_edit">编辑</string>
+    <string name="shot_delete">删除</string>
+    <string name="shot_caption">水印说明</string>
+    <string name="shot_popups">包含悬浮条</string>
+    <string name="shot_share_title">分享截屏</string>
+    <string name="shot_edit_title">编辑截屏</string>
+    <string name="shot_saving">正在保存…</string>
+    <string name="shot_saved">已保存到相册 › 网络测试</string>
+    <string name="shot_not_saved">未能保存到相册：%s</string>
+    <string name="shot_no_permission">缺少存储权限</string>
+    <string name="shot_failed">截屏失败</string>
+    <string name="shot_no_editor">未找到可编辑图片的应用</string>
+    <string name="shot_screen">当前屏幕</string>
+    <string name="shot_full_page">整页长图</string>
+    <string name="shot_long_taking">正在截取整页长图…</string>
+    <plurals name="shot_saved_part">
+        <item quantity="one">已保存到相册 › 网络测试 · 已截取当前附近 %d 屏（整页过长）</item>
+        <item quantity="other">已保存到相册 › 网络测试 · 已截取当前附近 %d 屏（整页过长）</item>
+    </plurals>
+    <string name="shot_long_failed">无法截取长图：%s</string>
+    <string name="shot_long_gone">页面已不在当前屏幕中</string>
+    <string name="shot_crop">裁剪</string>
+    <string name="shot_crop_hint">拖动上下边缘调整裁剪范围</string>
+    <string name="shot_crop_cancel">取消</string>
+    <string name="shot_crop_whole">整页</string>
+    <string name="shot_crop_done">完成</string>
+</resources>

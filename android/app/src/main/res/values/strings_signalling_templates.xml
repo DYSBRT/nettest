@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    
+    <string name="modem_filter_template_save">存为过滤模板</string>
+    <string name="modem_filter_template_edit">编辑过滤模板</string>
+    <string name="modem_filter_template_name">模板名称</string>
+    <string name="modem_filter_template_update">更新模板</string>
+    <string name="modem_filter_template_store">保存</string>
+    <string name="modem_filter_template_cancel">取消</string>
+    <string name="modem_filter_template_delete">删除</string>
+    
+    <string name="modem_filter_template_part">%1$s（部分）</string>
+    
+    <string name="modem_filter_template_all_but">除 %1$s 外全部</string>
+    <string name="modem_filter_template_nothing">不显示任何信令</string>
+</resources>

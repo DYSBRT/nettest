@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+
+    <string name="set_password_show">显示密码</string>
+    <string name="set_password_hide">隐藏密码</string>
+
+    <string name="set_title">设置</string>
+    <string name="set_open">打开设置</string>
+    <string name="set_app_version">网络测试 v%1$s (Build %2$d)</string>
+    <string name="set_site">NachoGlass 定制版</string>
+
+    
+    <string name="set_group_appearance">外观与材质</string>
+    <string name="set_theme">深浅主题</string>
+    <string name="set_theme_hint">浅色、深色或跟随系统。</string>
+    <string name="set_theme_light">浅色</string>
+    <string name="set_theme_dark">深色</string>
+    <string name="set_theme_system">跟随系统</string>
+    <string name="set_glass">玻璃透明特效</string>
+    <string name="set_glass_hint">开启实时模糊透明面板；关闭可降低渲染功耗。</string>
+    <string name="set_splash">启动动画</string>
+    <string name="set_splash_hint">打开应用时播放启动动画。</string>
+    <string name="set_bar_button_right">测速按钮靠右</string>
+    <string name="set_bar_button_right_hint">测速/脚本控制栏的开始按钮靠右显示，便于右手操作。</string>
+
+    
+    <string name="set_diag_mode">DIAG 读取方式</string>
+    <string name="set_diag_mode_hint">高通 Root 模式。DCI 可与其他诊断工具共存。</string>
+    <string name="set_diag_dci">DCI</string>
+    <string name="set_diag_memory_device">内存设备 (Memory device)</string>
+    
+    <string name="set_raw_diag">日志保存原始 DIAG</string>
+    <string name="set_raw_diag_hint">高通 Root 模式，同时保存原始诊断流以导出 .qmdl。</string>
+    <string name="set_raw_diag_hint_mtk">MediaTek with root. Also saves the modem\'s own logs, as the modem sent them.</string>
+    <string name="set_raw_diag_hint_shannon">Shannon with root. Also saves everything the modem sends, as .sdmraw for other tools. Logs grow dozens of times: about 40 MB an hour, hundreds of MB during fast data. Off is enough for everyday use.</string>
+    <string name="set_raw_diag_off">关闭</string>
+    <string name="set_raw_diag_standard">标准</string>
+    <string name="set_raw_diag_all">全部</string>
+    
+    <string name="set_menu_over_port">Modem menu via diagnostic port</string>
+    <string name="set_menu_over_port_hint">Shannon with root, being tested. Forcing and the engineering menu reach the modem\'s own menu through its diagnostic port instead of the phone\'s engineering interface, which Galaxy phones lack. No cell locks this way.</string>
+    
+    <string name="set_raw_diag_off_note">推荐。日志体积小且包含应用展示的全部数据，满足常规分析。</string>
+    <string name="set_raw_diag_standard_note">额外记录路测软件常用的基带诊断日志。</string>
+    <string name="set_raw_diag_standard_note_mtk">额外记录联发科基带诊断消息与事件。</string>
+    <string name="set_raw_diag_all_note_mtk">录制基带发出的全部原始数据（含 L1），每小时约 7 GB，用完请及时关闭。</string>
+    
+    <string name="set_raw_diag_all_title">录制全部原始诊断数据？</string>
+    <string name="set_raw_diag_all_description">标准模式已满足日常分析，全量录制会显著增加体积与功耗。</string>
+    <string name="set_raw_diag_all_description_mtk">标准模式已满足日常分析，全量录制包含完整 L1 原始日志，体积巨大。</string>
+    <string name="set_raw_diag_all_size_mtk">The modem sends about 6 MB a second: the log grows by about 2 MB a second, some 7 GB an hour.</string>
+    <string name="set_raw_diag_all_size">On a connection the modem sends up to 8 MB a second: the log grows by about 2 MB a second, some 7 GB an hour.</string>
+    <string name="set_raw_diag_all_drops">At hundreds of Mbit/s the modem can\'t send it all and skips some logs: the pages then show less than the real speed.</string>
+    <string name="set_raw_diag_all_dci">Over DCI some modems restart during fast downloads: if yours does, set DIAG reading to Memory device.</string>
+    <string name="set_raw_diag_all_phone">The phone works harder, heats up and drains the battery faster.</string>
+    <string name="set_raw_diag_all_short">For a short capture: turn it on, catch the problem, then back to Standard.</string>
+    <string name="set_raw_diag_all_record">Record everything</string>
+    <string name="set_raw_diag_all_cancel">取消</string>
+    <string name="set_raw_diag_all_note">All the modem has. Up to 7 GB an hour on a connection. Switch back once you have the capture.</string>
+
+    
+    <string name="set_group_battery">省电与定位</string>
+    <string name="set_location_always">后台持续定位</string>
+    <string name="set_location_always_hint">关闭后：切到后台自动停用定位，大幅省电；仅在打开地图页面时定位。</string>
+    <string name="set_keep_screen">保持屏幕常亮</string>
+    <string name="set_keep_screen_hint">应用在前台时阻止自动息屏。</string>
+    
+    <string name="set_group_privacy">隐私保护</string>
+    <string name="set_hide_ids">隐藏小区敏感 ID</string>
+    <string name="set_hide_ids_hint">用横线隐藏 Cell ID、PCI、TAC、TMSI 和 IP；或在页面双击快速切换。</string>
+    <string name="set_hide_ids_shots">仅在截屏与录屏中隐藏</string>
+    <string name="set_hide_ids_shots_hint">屏幕正常显示，仅截屏/录屏时自动打码。</string>
+
+    
+    <string name="set_group_screenshots">长截图</string>
+    <string name="set_shot_button">悬浮截屏按钮</string>
+    <string name="set_shot_button_hint">在底栏旁显示一键截屏按钮（自动隐藏底栏）。</string>
+    <string name="set_shot_full_page">默认截取整页长图</string>
+    <string name="set_shot_full_page_hint">超出屏幕的页面将直接截取整页长图；超长页面自动截取当前附近 5 屏。</string>
+    <string name="set_shot_trim">自动裁剪底部留白</string>
+    <string name="set_shot_trim_hint">自动裁掉页面内容下方的空白区域，仅保留有效数据区域。</string>
+    <string name="set_shot_caption">添加底部水印信息</string>
+    <string name="set_shot_caption_hint">在截屏底部添加机型与时间信息。</string>
+    <string name="set_shot_popups">截屏时隐藏浮窗</string>
+    <string name="set_shot_popups_none">无</string>
+    <string name="set_shot_popup_replay">日志回放条</string>
+    <string name="set_shot_popup_replay_hint">隐藏日志回放进度条。</string>
+    <string name="set_shot_popup_speed">测速栏</string>
+    <string name="set_shot_popup_speed_hint">关闭隐藏可在截图中保留实时测速结果。</string>
+    <string name="set_shot_popup_script">脚本栏</string>
+    <string name="set_shot_popup_script_hint">隐藏正在运行的脚本状态栏。</string>
+    <string name="set_shot_popups_note">保留显示的浮窗会自动下移填补空位；更新条与日志加载条始终自动隐藏。</string>
+
+    
+    <string name="update_title">版本信息</string>
+    <string name="update_version">当前版本</string>
+    <string name="update_auto">自动下载更新</string>
+    <string name="update_auto_hint">In the background, not when roaming. Installed when you close the app, or at once with Restart.</string>
+    <string name="update_bar_title">Update ready</string>
+    <string name="update_bar_title_available">Update available</string>
+    <string name="update_bar_download">下载</string>
+    <string name="update_bar_download_failed">Download failed. Try again.</string>
+    <string name="update_bar_hint_manual">%s · automatic downloads are off</string>
+    <string name="update_bar_hint_roaming">%s · not downloaded while roaming</string>
+    <string name="update_bar_title_failed">Update did not install</string>
+    <string name="update_bar_restart">Restart</string>
+    <string name="update_bar_more">+%d more</string>
+    <string name="update_bar_later">Later</string>
+    <string name="update_bar_hint">Restart: 网络测试 is back in a few seconds.</string>
+    <string name="update_bar_hint_log">Restart: the log pauses a few seconds, then goes on.</string>
+    <string name="update_bar_hint_ask">Restart: Android asks you to confirm first.</string>
+    <string name="update_bar_later_hint">Later: installs next time you open 网络测试.</string>
+    <string name="update_bar_later_hint_ask">Later: Android asks next time you open 网络测试.</string>
+    <string name="update_bar_going">网络测试 opens again in the new version.</string>
+    <string name="update_bar_failed">Settings → Updates has the details.</string>
+    <string name="update_check">检查更新</string>
+    
+    <string name="update_whats_new">更新日志</string>
+    <string name="update_whats_new_newer">New</string>
+    <string name="update_whats_new_installed">Installed</string>
+    <string name="update_up_to_date">%s · 已是最新</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_available">Download %s</string>
+    <string name="update_downloading">Downloading %d %%</string>
+    <string name="update_next_launch">%s at next launch</string>
+    <string name="update_install">Install %s</string>
+    <string name="update_installing">Installing…</string>
+    <string name="update_failed_check">Check failed</string>
+    <string name="update_failed_download">Download failed</string>
+    <string name="update_failed_damaged">Download damaged</string>
+    <string name="update_failed_install">Install failed</string>
+    <string name="update_installing_at_launch">Updating to %s</string>
+
+</resources>

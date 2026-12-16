@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="modem_presets">锁频模板</string>
+    <string name="modem_preset_new">新建模板</string>
+    <string name="modem_preset_edit">编辑模板</string>
+    <string name="modem_preset_name">模板名称</string>
+    <string name="modem_preset_save">保存模板</string>
+    <string name="modem_preset_delete">删除模板</string>
+    <string name="modem_preset_missing">当前基带不支持：%1$s</string>
+    <string name="modem_preset_nothing">无强制锁定</string>
+    <string name="modem_preset_undone">已恢复此前的锁定更改。</string>
+    
+    <string name="modem_bands_europe">欧洲频段</string>
+    <string name="modem_bands_north_america">北美频段</string>
+    <string name="modem_bands_latin_america">拉美频段</string>
+    <string name="modem_bands_middle_east">中东频段</string>
+    <string name="modem_bands_asia">亚洲频段</string>
+    <string name="modem_bands_oceania">大洋洲频段</string>
+    <string name="modem_bands_africa">非洲频段</string>
+    <string name="modem_bands_full_list">全部频段</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Scripts»: scripts shared (ScriptShareSheet) and taken in from a file or another app. -->
+<resources>
+    <string name="script_share_one">分享脚本</string>
+    <plurals name="script_share_many">
+        <item quantity="one">分享 %d 个脚本</item>
+        <item quantity="other">分享 %d 个脚本</item>
+    </plurals>
+    <string name="script_share_file">文件</string>
+    <string name="script_share_file_hint">导出为 .json 文件，适合通过聊天、邮件或网盘发送，在另一台手机用「网络测试」打开即可导入。</string>
+    <string name="script_share_message">文本消息</string>
+    <string name="script_share_message_hint">以纯文本分享；在另一台手机复制后，在脚本页点击「从剪贴板粘贴」即可导入。</string>
+    <string name="script_share_copy">复制</string>
+    <string name="script_share_copy_hint">复制到剪贴板，便于在脚本页直接粘贴。</string>
+    <string name="script_share_too_long">内容过长</string>
+    <string name="script_share_failed">分享失败：%1$s</string>
+    <plurals name="script_copied_many">
+        <item quantity="one">已复制 %d 个脚本</item>
+        <item quantity="other">已复制 %d 个脚本</item>
+    </plurals>
+    <string name="script_open_file">打开文件</string>
+    <string name="script_file_bad">此文件中未包含有效脚本</string>
+    <string name="script_added_one">已添加脚本“%1$s”</string>
+    <plurals name="script_added_many">
+        <item quantity="one">已添加 %d 个脚本</item>
+        <item quantity="other">已添加 %d 个脚本</item>
+    </plurals>
+    <!-- Scripts handed over from outside (a file opened with the app, a link): shown before they are added (AddScriptsSheet). -->
+    <string name="script_add_one">添加此脚本？</string>
+    <plurals name="script_add_many">
+        <item quantity="one">添加这 %d 个脚本？</item>
+        <item quantity="other">添加这 %d 个脚本？</item>
+    </plurals>
+    <string name="script_add_note">将追加到你的脚本列表中，不会自动运行。</string>
+    <string name="script_add_cancel">取消</string>
+    <string name="script_add_go">添加</string>
+</resources>

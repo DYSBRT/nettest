@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    
+    <string name="modem_hold">暂停/冻结画面</string>
+    <string name="modem_live">实时</string>
+    <string name="modem_held">已冻结</string>
+    <string name="modem_log_close">关闭日志</string>
+    <string name="modem_replay_timeline">时间轴</string>
+    <string name="modem_replay_back">上一条</string>
+    <string name="modem_replay_forward">下一条</string>
+    <string name="modem_replay_play">播放</string>
+    <string name="modem_replay_pause">暂停</string>
+    <string name="modem_replay_behind">%1$s 前</string>
+    <string name="modem_replay_slow">回放倍速 ×%1$s</string>
+    <string name="modem_replay_moment">定位到此时刻</string>
+    <string name="modem_log_loading">正在打开日志… %1$d%%</string>
+    <string name="modem_log_open_failed">日志打开失败：%1$s</string>
+    <string name="modem_log_open_file">打开日志文件</string>
+    <string name="modem_log_not_log">该文件不是有效的基带日志。</string>
+    <string name="modem_log_newer">该日志由更新版本录制，请升级应用。</string>
+    <string name="modem_log_empty">该日志不包含任何记录。</string>
+
+    <string name="modem_logs">日志</string>
+    <string name="modem_logs_title">基带日志</string>
+    <string name="modem_log_current">正在记录</string>
+    <string name="modem_log_current_none">尚未开始记录</string>
+    <string name="modem_log_current_next">下次读取数据时将自动开始新日志。</string>
+    <string name="modem_log_save">保存日志</string>
+    <string name="modem_log_saved">已保存</string>
+    <string name="modem_log_new">新建日志</string>
+    <string name="modem_log_new_hint">当前记录将持续写入此日志。</string>
+    <string name="modem_log_discard">丢弃</string>
+    <string name="modem_log_discard_confirm">删除当前日志并开始新录制？</string>
+    <string name="modem_log_saved_group">已保存的日志</string>
+    <string name="modem_log_recent_group">未保存会话</string>
+    <string name="modem_log_recent_note">未保存的日志：保留最近 3 次会话，最长 7 天。</string>
+    
+    <string name="modem_log_recent_note_where">未保存的日志：保留最近 3 次会话，最长 7 天，位于 %1$s。</string>
+    <string name="modem_log_folder">日志保存目录</string>
+    <string name="modem_log_folder_app">The app\'s folder: Android/data/…/modem_logs/logs</string>
+    
+    <string name="modem_log_home_folder" translatable="false">Efira</string>
+    <string name="modem_copy_app_folder" translatable="false">Android/data/…/modem_logs/logs</string>
+    <string name="modem_log_home_title">Where logs are kept</string>
+    <string name="modem_log_home_text">Logs you save, and the ones recorded into a folder, go to %1$s. Open them in Files or any file manager.</string>
+    <string name="modem_log_home_recent">Sessions you don\'t save go to its unsaved folder: the last 3, up to 7 days.</string>
+    <string name="modem_log_home_change">Change folder</string>
+    <string name="modem_log_home_ok">确定</string>
+    <string name="modem_log_folder_pick">Change</string>
+    <string name="modem_log_folder_reset">重置</string>
+    <string name="modem_log_none">暂无已保存日志</string>
+    
+    <string name="modem_log_search">搜索日志</string>
+    <string name="modem_log_search_hint">Name, folder, phone or date</string>
+    <string name="modem_log_search_none">No logs match «%1$s».</string>
+    <string name="modem_log_sort_date">按日期</string>
+    <string name="modem_log_sort_size">按大小</string>
+    <string name="modem_log_sort_duration">按时长</string>
+    <string name="modem_log_sort_name">按名称</string>
+    <string name="modem_log_open">打开</string>
+    <string name="modem_log_rename">重命名</string>
+    <string name="modem_log_share">分享日志</string>
+    <string name="modem_log_delete">删除日志</string>
+    <string name="modem_log_delete_confirm">Delete «%1$s»? This cannot be undone.</string>
+    <string name="modem_log_cancel">取消</string>
+    <string name="modem_log_name">名称</string>
+    <string name="modem_log_save_title">保存日志</string>
+    <string name="modem_log_save_hint">Moves to the folder when recording ends.</string>
+    <string name="modem_log_rename_title">重命名日志</string>
+    
+    <string name="modem_log_share_title">分享日志</string>
+    <string name="modem_log_anonymous">脱敏匿名副本</string>
+    <string name="modem_log_anonymous_hint">去除位置与敏感 ID 后安全分享，原日志不变。</string>
+    <string name="modem_log_anonymous_out">Taken out: GPS track, cell IDs, PCI and TAC, IMSI, IMEI and TMSI, phone numbers, SMS, IP addresses, keys, SIM names, dates.</string>
+    <string name="modem_log_anonymous_in">Left in: operator, bands, channels, signal levels, signaling without identities, phone model.</string>
+    <string name="modem_log_anonymous_limit">Cell maps can\'t locate you from it. The operator still might.</string>
+    <string name="modem_log_not_anonymous">Not anonymous: the log goes as it was recorded. It may hold your GPS track, cell IDs, IMSI, IMEI and TMSI, phone numbers, SMS, IP addresses, SIM names, dates and time zone.</string>
+    <string name="modem_log_not_anonymous_hint">Anyone with the file can read them. The anonymous copy removes them.</string>
+    <string name="modem_log_anonymous_save">Save anonymous copy</string>
+    <string name="modem_log_anonymous_name">Anonymous log</string>
+    <string name="modem_log_anonymous_making">Making the copy… %1$d%%</string>
+    
+    <string name="modem_log_diag">Export as .%1$s</string>
+    <string name="modem_log_diag_making">Converting… %1$d%%</string>
+    <string name="modem_log_diag_hint">Raw DIAG for desktop log analyzers. Not anonymous.</string>
+    <string name="modem_log_diag_hint_sdm">Raw DM log for desktop log analyzers. Not anonymous.</string>
+    <string name="modem_log_diag_hint_mtk">Raw logger frames for MediaTek\'s ELT. Not anonymous.</string>
+    <string name="modem_log_diag_stop">停止</string>
+    <string name="modem_log_anonymous_failed">No anonymous copy was made: %1$s</string>
+    <string name="modem_log_anonymous_mark">Anonymous</string>
+    <string name="modem_log_failed">Did not work: %1$s</string>
+    <string name="modem_log_total">Logs take %1$s · unsaved ones in Android/data/…/files/modem_logs</string>
+    <string name="modem_log_total_here">Logs take %1$s</string>
+    <string name="modem_log_write_failed">The log is not being written: the phone is out of space.</string>
+    
+    <string name="modem_log_now">现在</string>
+    
+    <string name="modem_log_seconds">%1$ds</string>
+    <string name="modem_log_minutes_seconds">%1$dm %2$ds</string>
+    <string name="modem_log_minutes">%1$dm</string>
+    <string name="modem_log_hours_minutes">%1$dh %2$dm</string>
+    <string name="modem_log_hours">%1$dh</string>
+    <string name="modem_log_days_hours">%1$dd %2$dh</string>
+    <string name="modem_log_days">%1$dd</string>
+    <string name="modem_log_kb">%1$s KB</string>
+    <string name="modem_log_mb">%1$s MB</string>
+    <string name="modem_log_gb">%1$s GB</string>
+    <plurals name="modem_log_count">
+        <item quantity="one">%d log</item>
+        <item quantity="other">%d logs</item>
+    </plurals>
+
+    
+    <string name="modem_log_folder_new">新建文件夹</string>
+    <string name="modem_log_folder_name">文件夹名</string>
+    <string name="modem_log_folder_create">创建</string>
+    <string name="modem_log_folder_rename_title">Rename the folder</string>
+    <string name="modem_log_folder_delete">删除文件夹</string>
+    <string name="modem_log_folder_delete_confirm">Delete the folder «%1$s»? Its logs stay in Saved.</string>
+    <string name="modem_log_folder_taken">There is a folder «%1$s» already.</string>
+    <string name="modem_log_folder_empty">Empty: add logs with its ⋯ → Move logs here.</string>
+    <string name="modem_log_folder_fill">Move logs here</string>
+    <string name="modem_log_folder_fill_title">Move logs to «%1$s»</string>
+    <string name="modem_log_move_button">移动</string>
+    <string name="modem_log_pick_none">No other logs.</string>
+    <string name="modem_log_not_saved">Not saved</string>
+    <string name="modem_log_folder_record">Record here</string>
+    <string name="modem_log_folder_record_hint">New logs are saved here. The current log ends now.</string>
+    <string name="modem_log_folder_record_stop">Stop recording here</string>
+    <string name="modem_log_recording_here">Recording here</string>
+    <string name="modem_log_record_into_hint">New logs are saved into «%1$s».</string>
+    <string name="modem_log_move">Move to folder</string>
+    <string name="modem_log_no_folder">No folder</string>
+    <string name="modem_log_into">Folder</string>
+    
+    <string name="modem_log_saved_in">Saved · %1$s</string>
+</resources>

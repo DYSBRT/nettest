@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="settings_file_title">配置备份与恢复</string>
+    <string name="settings_file_export">导出配置</string>
+    <string name="settings_file_export_hint">包含界面自定义、设置项、锁频模板、测速服务器与脚本</string>
+    <string name="settings_file_export_line">可用于本地备份或迁移到另一台设备。</string>
+    <string name="settings_file_import">导入配置</string>
+    <string name="settings_file_import_hint">从本机或其他设备导出的配置文件恢复。</string>
+    <string name="settings_file_save">保存到文件</string>
+    <string name="settings_file_share">分享</string>
+    <string name="settings_file_saved">配置已保存</string>
+    <string name="settings_file_failed">导出失败：%1$s</string>
+    <string name="settings_file_file_bad">不是有效的「网络测试」配置文件</string>
+    <string name="settings_file_import_note">勾选的配置将覆盖当前设置，应用随后会自动重启生效。</string>
+    <string name="settings_file_import_busy">测速或脚本正在运行，请结束后再导入（导入后需重启应用）。</string>
+
+    <string name="settings_file_part_customization">界面自定义</string>
+    <string name="settings_file_part_customization_hint">测试页布局、数值格式、CA 矩阵、图表与配色</string>
+    <string name="settings_file_part_settings">设置</string>
+    <string name="settings_file_part_settings_hint">主题、地图、基带采样、定位、隐私与 TDD 帧配置</string>
+    <string name="settings_file_part_forcing">锁频模板</string>
+    <string name="settings_file_part_forcing_hint">锁频页面中保存的自定义模板</string>
+    <string name="settings_file_part_speedtest">测速</string>
+    <string name="settings_file_part_speedtest_hint">已添加的测速服务器与测速选项</string>
+    <string name="settings_file_part_scripts">脚本</string>
+    <string name="settings_file_part_scripts_hint">已保存的自动化脚本（不含历史结果）</string>
+    <plurals name="settings_file_templates">
+        <item quantity="one">%d 个模板</item>
+        <item quantity="other">%d 个模板</item>
+    </plurals>
+    <plurals name="settings_file_servers">
+        <item quantity="one">%d 个服务器</item>
+        <item quantity="other">%d 个服务器</item>
+    </plurals>
+    <plurals name="settings_file_scripts">
+        <item quantity="one">%d 个脚本</item>
+        <item quantity="other">%d 个脚本</item>
+    </plurals>
+
+    
+    <string name="settings_file_apply_title">应用这些配置？</string>
+    <string name="settings_file_apply_go">应用并重启</string>
+    <string name="settings_file_no_changes">无变化：当前已是相同配置</string>
+    <string name="settings_file_all_same">这些配置与当前设置完全一致。</string>
+    <string name="settings_file_area_size">页面字号</string>
+    <string name="settings_file_area_reading">基带读取</string>
+    <string name="settings_file_area_location">定位设置</string>
+    <string name="settings_file_area_tdd">TDD 帧配置</string>
+    <string name="settings_file_area_other">其他</string>
+    <string name="settings_file_area_sim">SIM %1$d 独立配置</string>
+    <string name="settings_file_area_test_options">测速选项</string>
+    <plurals name="settings_file_replaces_scripts">
+        <item quantity="one">将替换现有的 %d 个脚本</item>
+        <item quantity="other">将替换现有的 %d 个脚本</item>
+    </plurals>
+
+    
+    <string name="settings_file_reset">重置设置</string>
+    <string name="settings_file_reset_hint">恢复到上次导入前的状态，或恢复为初始默认设置。</string>
+    <string name="settings_file_reset_line">重置前会自动备份当前配置，随时可撤销还原。</string>
+    <string name="settings_file_before">恢复到修改前的配置</string>
+    <string name="settings_file_before_title">确认恢复到修改前的配置？</string>
+    <string name="settings_file_before_go">恢复并重启</string>
+    <string name="settings_file_before_import">%1$s 导入前的配置</string>
+    <string name="settings_file_before_reset">%1$s 重置前的配置</string>
+    <string name="settings_file_before_restore">%1$s 还原前的配置</string>
+    <string name="settings_file_or_defaults">或恢复为全新安装默认状态：</string>
+    <string name="settings_file_already_default">已是默认</string>
+    <string name="settings_file_all_default">所有设置均已是初始默认状态。</string>
+    <string name="settings_file_reset_note">勾选的部分将恢复为默认；日志、基站文件与基带备份会保留，随后应用自动重启。</string>
+    <string name="settings_file_reset_busy">测速或脚本正在运行，请结束后再重置（重置需重启应用）。</string>
+    <string name="settings_file_reset_go">重置并重启</string>
+    <string name="settings_file_reset_starters">将恢复内置默认模板</string>
+    <plurals name="settings_file_reset_scripts">
+        <item quantity="one">将删除你的 %d 个脚本</item>
+        <item quantity="other">将删除你的 %d 个脚本</item>
+    </plurals>
+
+    
+    <string name="settings_file_link">生成分享链接</string>
+    <string name="settings_file_link_note">拥有链接的人均可查看配置内容，应用在修改设置前会先向你确认。</string>
+    <string name="settings_file_link_failed">生成链接失败：%1$s</string>
+    <string name="settings_file_link_opening">正在打开链接…</string>
+    <string name="settings_file_link_open_failed">打开链接失败：%1$s</string>
+    <string name="script_share_link">生成分享链接</string>
+    <string name="script_share_link_hint">拥有链接的人均可查看，添加前会先展示脚本内容。</string>
+</resources>

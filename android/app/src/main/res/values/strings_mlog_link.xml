@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="mlog_link">生成日志分享链接</string>
+    <string name="mlog_link_title">在线查看链接</string>
+    <string name="mlog_link_about">持有链接与密码的人可在网页端查看此日志。</string>
+    
+    <string name="mlog_link_goes_anonymous">将上传脱敏匿名副本。</string>
+    <string name="mlog_link_goes_recorded">将上传原始日志（包含 GPS 轨迹、IMSI、IMEI 等敏感信息）。</string>
+    
+    <string name="mlog_link_keep">有效时长</string>
+    <string name="mlog_link_keep_1h">1 h</string>
+    <string name="mlog_link_keep_12h">12 h</string>
+    <string name="mlog_link_keep_day">1 天</string>
+    <string name="mlog_link_keep_week">7 天</string>
+    <string name="mlog_link_keep_14d">14 天</string>
+    <string name="mlog_link_password">访问密码</string>
+    <string name="mlog_link_password_short">至少 4 位字符</string>
+    <string name="mlog_link_upload">生成链接</string>
+    <string name="mlog_link_sending">Sending %1$d %%</string>
+    <string name="mlog_link_checking">efira.app is reading it…</string>
+    <string name="mlog_link_cancel">取消</string>
+    <string name="mlog_link_made">Valid until %1$s. Only this app can take it down.</string>
+    <string name="mlog_link_share">Share link</string>
+    <string name="mlog_link_copy_password">Copy password</string>
+    <string name="mlog_link_password_copied">Password copied</string>
+    <string name="mlog_link_delete">Delete link</string>
+    <string name="mlog_link_deleted">Deleted from efira.app</string>
+    <string name="mlog_link_failed">Could not make the link: %1$s</string>
+    <string name="mlog_link_delete_failed">Could not delete it: %1$s</string>
+    <string name="mlog_link_opening">Opening the log from efira.app…</string>
+    <string name="mlog_links_group">On efira.app</string>
+    <string name="mlog_link_until">until %1$s</string>
+    <string name="mlog_link_copy">Copy link</string>
+    <string name="mlog_link_copied">Link copied</string>
+    <string name="mlog_link_open">Open on efira.app</string>
+    <string name="mlog_link_delete_confirm">Delete “%1$s” from efira.app? The link stops opening for anyone who has it.</string>
+    <string name="mlog_link_password_note">The app doesn\'t keep the password: if you lose it, make a new link.</string>
+    
+    <string name="mlog_link_refused_size">efira.app takes logs up to 64 MB</string>
+    <string name="mlog_link_refused_closed">efira.app closed the log: open it on the page again</string>
+    <string name="mlog_link_refused_not_log">efira.app: this is not a modem log</string>
+    <string name="mlog_link_refused_unread">efira.app could not read this log</string>
+    <string name="mlog_link_refused_often">efira.app accepts only a few logs a minute; try again later</string>
+    <string name="mlog_link_refused_busy">efira.app is busy; try again in a minute</string>
+    <string name="mlog_link_refused_big">efira.app: the log is too big</string>
+    <string name="mlog_link_unreadable">the log cannot be read</string>
+    <string name="mlog_link_shorter">the log got shorter</string>
+    
+    <string name="efira_link_refused">efira.app: %1$s</string>
+    <string name="efira_link_no_link">efira.app: no link in the answer</string>
+</resources>

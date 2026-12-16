@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="speed_kind_mlab">M-Lab</string>
+    <string name="speed_mlab_error">无法加载 M-Lab 服务器列表</string>
+    <string name="speed_mlab_note">M-Lab 开放测速研究平台</string>
+    <string name="speed_mlab_nearest">最近节点</string>
+    <string name="speed_mlab_nearest_detail">开始时自动选择</string>
+    <string name="speed_mlab_consent">M-Lab 为开放网络研究平台，每次测速结果（含 IP 与时间）会以公开数据形式保存；如需匿名化 IP 可向其申请。\n\nM-Lab 每日限测 40 次，不支持脚本调用。</string>
+    <string name="speed_consent_link">隐私政策</string>
+    <string name="speed_consent_agree">同意并继续</string>
+    <string name="speed_tests_used">过去 24 小时已测 %1$d / %2$d 次</string>
+    <string name="speed_tests_none_left">今日次数已用完，下次可用：%1$s</string>
+    <string name="speed_daily_limit">%1$s 每日限测 %2$d 次，下次可用：%3$s，可先切换其他节点。</string>
+    <string name="speed_consent_needed">请再次选择该节点以同意使用条款。</string>
+</resources>

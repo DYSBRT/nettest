@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    
+    <string name="page_order_title">页面顺序</string>
+    <string name="page_order_drag">拖动排序</string>
+    <string name="page_order_up">上移</string>
+    <string name="page_order_down">下移</string>
+</resources>

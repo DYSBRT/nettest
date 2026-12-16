@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="widget_loading">加载中…</string>
+    <string name="widget_start">开始读取基带</string>
+    <string name="widget_not_reading">未在读取基带</string>
+    <string name="widget_reading">正在读取基带…</string>
+    <string name="widget_permission">点击授予权限</string>
+    <string name="widget_location_off">定位服务已关闭</string>
+    <string name="widget_no_sim">无 SIM 卡</string>
+    <string name="widget_no_service">无服务</string>
+    <string name="widget_sim">SIM %1$d</string>
+    <string name="widget_more">+%1$d 个</string>
+
+    <string name="widget_cell_label">当前小区卡片</string>
+    <string name="widget_cell_band">Band</string>
+    <string name="widget_cell_description">主服务小区：Band、信号强度、质量与载波聚合状态。</string>
+
+    <string name="widget_signal_label">信号强度卡片</string>
+    <string name="widget_signal_description">Signal level over the last 30 minutes, in the modem page\'s colours, with cell changes.</string>
+
+    <string name="widget_log_label">日志记录开关</string>
+    <string name="widget_log_description">Whether the modem log is recording and for how long; save or stop it with a tap.</string>
+    <string name="widget_log_recording">Recording</string>
+    <string name="widget_log_not_recording">Not recording</string>
+    <string name="widget_log_not_saved">Not saved yet</string>
+    <string name="widget_log_saved">Saved as %1$s</string>
+    <string name="widget_log_starts">▶ starts a new log</string>
+    <string name="widget_log_save">保存</string>
+    <string name="widget_log_stop">停止</string>
+
+    <string name="widget_forcing_label">锁频快捷开关</string>
+    <string name="widget_forcing_description">Apply a forcing template to a SIM, or release it, with a tap. Root or Shizuku.</string>
+    <string name="widget_forcing_title">锁频 / 锁网</string>
+    <string name="widget_forcing_auto">自动</string>
+    <string name="widget_forcing_held">Held: %1$s</string>
+    <string name="widget_forcing_free">Not forced: the modem decides</string>
+    <string name="widget_forcing_unknown">Tap a template to apply it</string>
+    <string name="widget_forcing_applying">Holding to %1$s…</string>
+    <string name="widget_forcing_clearing">Releasing…</string>
+
+    <string name="widget_speed_label">快捷测速卡片</string>
+    <string name="widget_speed_description">The last speed test and the cell it was measured on; run one with a tap.</string>
+    <string name="widget_speed_title">测速</string>
+    <string name="widget_speed_run">Run a speed test</string>
+    <string name="widget_speed_stop">Stop the speed test</string>
+    <string name="widget_speed_down">下载</string>
+    <string name="widget_speed_up">上传</string>
+    <string name="widget_speed_ping">Ping</string>
+    <string name="widget_speed_none">No test yet: ▶ runs one</string>
+    <string name="widget_speed_connecting">Connecting…</string>
+    <string name="widget_speed_pinging">Ping…</string>
+    <string name="widget_speed_downloading">Download…</string>
+    <string name="widget_speed_uploading">Upload…</string>
+
+    <string name="widget_site_label">基站信息卡片</string>
+    <string name="widget_site_description">The serving site from your cell files: direction, distance and the cell\'s sector.</string>
+    <string name="widget_site_no_files">No cell files: add yours on the map</string>
+    <string name="widget_site_unknown">Not in your cell files</string>
+    <string name="widget_site_sector">Sector %1$d°</string>
+    <string name="widget_site_off">%1$d° off its axis</string>
+    <string name="widget_site_guess">by channel and code</string>
+    <string name="widget_site_no_place">phone location unknown</string>
+</resources>

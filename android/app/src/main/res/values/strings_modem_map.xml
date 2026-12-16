@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_modem_map">地图</string>
+    <string name="modem_map_layers">图层</string>
+    <string name="modem_map_cell">小区</string>
+    <string name="modem_map_handover">切换</string>
+    <string name="modem_map_handover_marks">切换标记</string>
+    <string name="modem_map_idle">无流量</string>
+    <string name="modem_map_labels">标注</string>
+    <string name="modem_map_label_values">数值</string>
+    <string name="modem_map_label_down">DL</string>
+    <string name="modem_map_label_up">UL</string>
+    <string name="modem_map_motion">移动速度</string>
+    <string name="modem_map_none_in_view">当前视野无轨迹</string>
+    <string name="modem_map_find">搜索 eNB、gNB、小区、PCI</string>
+    <string name="modem_map_find_open">搜索基站与小区</string>
+    <string name="modem_map_nsa_leg">NSA 模式下优先显示 5G 信号</string>
+    <string name="modem_map_served_title">经过的基站与小区</string>
+    <string name="modem_map_served_none">尚未驻留任何小区</string>
+    <string name="modem_map_served_times">×%1$d</string>
+    <plurals name="modem_map_handover_count">
+        <item quantity="one">%d handover</item>
+        <item quantity="other">%d handovers</item>
+    </plurals>
+    <string name="modem_map_no_fix">无 GPS 定位</string>
+    <string name="modem_map_km">%1$s km</string>
+    <string name="modem_map_m">%1$d m</string>
+    <string name="modem_map_more_cells">%1$d more</string>
+    <string name="modem_map_gps">GPS</string>
+    <string name="modem_gps_all">卫星 + 网络定位</string>
+    <string name="modem_gps_satellites">仅卫星定位</string>
+    <string name="modem_gps_network">仅网络定位</string>
+    <string name="gps_guard">防定位欺骗检测</string>
+    <string name="gps_spoofed">GPS spoofed · network</string>
+    <string name="gps_spoofed_no_place">GPS spoofed · no location</string>
+</resources>
