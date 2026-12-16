@@ -79,7 +79,7 @@
 
 本项目的实现离不开以下优秀开源项目与社区工具的贡献，特此致谢：
 
-- [**Efira**](https://github.com/reyzzxx/efira)（作者：[@reyzzxx](https://github.com/reyzzxx)）—— 本项目基于 Efira 开源代码进行二次开发与深度定制，感谢原作者构建了如此优秀、现代化的 Android 基带直读与信令解码框架。
+- [**Efira**](https://github.com/reyzzxx/efira)（作者：[@reyzzxx](https://github.com/reyzzxx)）—— 感谢原作者构建了如此优秀、现代化的 Android 基带直读与信令解码框架。
 - [**SPeedTest_Release**](https://github.com/yuliwen2003-max/SPeedTest_Release)（作者：[@yuliwen2003-max](https://github.com/yuliwen2003-max)）—— 首页顶部一键拉上传 / 下载流量测速功能的灵感来源。
 - **NSG-Network-ID** —— 基站设备方（华为 / 中兴 / 爱立信 / 诺基亚 / 大唐 / 三星）、TDD 时隙配比、承建方与广播 PLMN 识别逻辑参考。
 - **QMIToolBox** —— 高通 QMI NAS 锁频（特别是骁龙 865 / X55 平台 `0x0033` TLV 组合与回退逻辑）兼容性参考。
